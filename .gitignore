@@ -1,0 +1,8 @@
+.env
+.env.*
+!.env.example
+backend/chroma/
+__pycache__/
+.venv/
+node_modules/
+.next/
